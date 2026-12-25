@@ -1,0 +1,7 @@
+method,train_seed,requested_steps,realized_steps,workers,wall_seconds,reference_policy
+scratch,0,65536,65536,2,100.461,
+scratch,1,65536,65536,2,88.406,
+scratch,2,65536,65536,2,87.408,
+warm_start,0,65536,65536,2,90.498,policy.zip
+warm_start,1,65536,65536,2,87.316,policy.zip
+warm_start,2,65536,65536,2,85.989,policy.zip

@@ -1,0 +1,6 @@
+method,train_seed,requested_steps,realized_steps,workers,wall_seconds
+lane_reward,0,196608,196608,4,221.529
+lane_reward,1,196608,196608,4,223.207
+ppo,0,196608,196608,4,266.871
+ppo,1,196608,196608,4,232.538
+reference,0,300000,311296,4,284.664

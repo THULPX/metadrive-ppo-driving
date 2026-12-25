@@ -1,0 +1,16 @@
+method,seed,workers,steps,pretraining
+warm_start,0,2,65536,311296
+warm_start,1,2,65536,311296
+warm_start,2,2,65536,311296
+cruise,0,2,65536,0
+cruise,1,2,65536,0
+cruise,2,2,65536,0
+residual,0,2,65536,0
+residual,1,2,65536,0
+residual,2,2,65536,0
+adaptive,0,2,65536,0
+adaptive,1,2,65536,0
+adaptive,2,2,65536,0
+pace,0,2,65536,0
+pace,1,2,65536,0
+pace,2,2,65536,0

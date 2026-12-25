@@ -1,0 +1,3 @@
+method,traffic_density,episodes,seeds,completed,success_rate,collision_rate,out_of_road_rate,mean_completion,mean_episode_rmse_m,mean_speed_kmh
+scratch,all,72,3,0,0.00000000,0.08333333,0.91666667,0.35297128,0.24579721,34.63390265
+warm_start,all,72,3,7,0.09722222,0.19444444,0.70833333,0.47077651,0.44954011,35.62463065

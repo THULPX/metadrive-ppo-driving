@@ -1,0 +1,2 @@
+method,train_seed,scenario_seed,traffic_density,success,collision,out_of_road,completion,lateral_rmse_m,mean_speed_kmh,steps,eval_return
+reference,0,5,0.000000,1,0,0,0.975860,0.823322,43.744551,129,169.578079
